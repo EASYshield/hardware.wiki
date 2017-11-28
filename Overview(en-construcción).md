@@ -19,3 +19,7 @@ Además de esto, se van acumulando componentes electrónicos difíciles de clasi
 ## ¿Como?
 ***
 Para el diseño y la elaboración de las placas se ha intentado seguir escrupulosamente la estructura de aprendizaje que sigue la web [built in examples arduino](https://www.arduino.cc/en/Tutorial/BuiltInExamples) y se ha conseguido que las placas sean compatibles con más del 80% del IDE de arduino. Si eliminamos los ejemplos con componentes especialmente caros o voluminosos hablaríamos de que la práctica totalidad de los ejemplos pueden seguirse con este kit de escudos.
+***
+## Herramientas
+***
+Se ha hecho todo el desarrollo con [kicad](http://kicad-pcb.org/), herramienta libre para el desarrollo de circuitos electrónicos, para los componentes electrónicos faltos de modelo 3d, se elaboraron estos con [freecad](http://freecadweb.org/).
